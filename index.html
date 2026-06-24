@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Datenschutzerklärung – Roodle</title>
+<meta name="description" content="Datenschutzerklärung der App Roodle" />
+<style>
+  :root { --ink: #14110F; --bg: #F5F1E8; --accent: #FF5C39; --card: #FFFFFF; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6; padding: 24px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  header {
+    background: var(--accent); color: #fff; border: 3px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--ink); padding: 20px 24px; margin: 8px 0 32px;
+  }
+  header h1 { margin: 0; font-size: 28px; letter-spacing: -0.5px; }
+  header p { margin: 6px 0 0; font-weight: 600; opacity: 0.95; }
+  main {
+    background: var(--card); border: 3px solid var(--ink);
+    box-shadow: 6px 6px 0 var(--ink); padding: 8px 28px 28px;
+  }
+  h2 { margin-top: 28px; font-size: 20px; border-bottom: 2px solid var(--ink); padding-bottom: 6px; }
+  a { color: var(--accent); font-weight: 600; }
+  address { font-style: normal; line-height: 1.7; }
+  strong { color: var(--ink); }
+  footer { text-align: center; margin: 28px 0 8px; font-size: 13px; opacity: 0.6; }
+  @media (max-width: 540px) {
+    header, main { box-shadow: 4px 4px 0 var(--ink); border-width: 2px; }
+    body { padding: 14px; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Datenschutzerklärung – Roodle</h1>
+    <p>Stand: 24. Juni 2026</p>
+  </header>
+  <main>
+    <h2>Verantwortlicher</h2>
+    <address>
+      Fabian Eichhoff<br />
+      Am Egelsee 10<br />
+      07743 Jena<br />
+      Deutschland<br />
+      E-Mail: <a href="mailto:roodle@fabianeichhoff.de">roodle@fabianeichhoff.de</a>
+    </address>
+
+    <h2>Welche Daten wir verarbeiten</h2>
+    <p><strong>Kontodaten.</strong> Bei der Registrierung: E-Mail-Adresse und Passwort
+    (verwaltet über Firebase Authentication), Anzeigename und optionales Profilbild.</p>
+
+    <p><strong>Crew- &amp; Nutzungsdaten.</strong> Inhalte, die du in der App anlegst:
+    Crews/Gruppen und Mitgliedschaften, Ausgaben und Abrechnungen, Einkaufslisten,
+    Putzplan-Aufgaben, Kalender-Einträge, Umfragen, Wetten, Kaffeebestellungen und
+    Stimmungs-Einträge („Vibe"). Diese Daten werden in Google Firestore gespeichert.</p>
+
+    <p><strong>Profilbild &amp; KI-Stilisierung.</strong> Wenn du ein Profilbild hochlädst
+    und die KI-Stilisierung nutzt, wird das Bild zur Verarbeitung an unseren Server
+    (Firebase Cloud Functions) und an Google Vertex AI übermittelt. Das stilisierte
+    Ergebnis wird in deinem Profil gespeichert.</p>
+
+    <p><strong>Mikrofon / Spracheingabe.</strong> Wenn du eine Ausgabe per Sprache erfasst,
+    wird die Aufnahme bzw. der erkannte Text zur Umwandlung in eine Ausgabe verarbeitet
+    (Spracherkennung des Geräts und/oder unser Server mit Google Vertex AI). Das Mikrofon
+    wird nur bei aktiver Nutzung dieser Funktion verwendet.</p>
+
+    <p><strong>Automatische Kategorisierung &amp; Texte.</strong> Ausgabentitel und ähnliche
+    Eingaben können zur Kategorisierung bzw. zum Erzeugen von Auswertungstexten an unseren
+    Server / Google Vertex AI übermittelt werden.</p>
+
+    <h2>Zwecke und Rechtsgrundlage</h2>
+    <p>Wir verarbeiten diese Daten ausschließlich, um die Funktionen der App bereitzustellen
+    (Vertragserfüllung, Art. 6 Abs. 1 lit. b DSGVO). Es findet <strong>kein Verkauf</strong>
+    deiner Daten und <strong>keine Werbung</strong> statt.</p>
+
+    <h2>Auftragsverarbeiter</h2>
+    <p><strong>Google Firebase</strong> (Authentication, Firestore, Cloud Functions) und
+    <strong>Google Vertex AI</strong> – Google Ireland Ltd. / Google LLC, als
+    Auftragsverarbeiter. Bei der Nutzung von Google-Diensten kann es zu einer Übermittlung
+    von Daten in die USA kommen. Google ist unter dem EU-US Data Privacy Framework
+    zertifiziert.</p>
+
+    <h2>Speicherdauer &amp; Löschung</h2>
+    <p>Deine Daten bleiben gespeichert, solange dein Konto besteht. Du kannst dein Konto
+    jederzeit in der App unter <strong>Profil → Account löschen</strong> vollständig
+    entfernen. Dabei werden dein Profil gelöscht und deine Mitgliedschaften aus den Crews
+    entfernt.</p>
+
+    <h2>Deine Rechte</h2>
+    <p>Dir stehen die Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung,
+    Datenübertragbarkeit und Widerspruch zu (Art. 15–21 DSGVO) sowie ein Beschwerderecht
+    bei einer Aufsichtsbehörde. Wende dich dafür an
+    <a href="mailto:roodle@fabianeichhoff.de">roodle@fabianeichhoff.de</a>.</p>
+
+    <h2>Kontakt</h2>
+    <p>Bei Fragen zum Datenschutz:
+    <a href="mailto:roodle@fabianeichhoff.de">roodle@fabianeichhoff.de</a></p>
+  </main>
+  <footer>© 2026 Fabian Eichhoff · Roodle</footer>
+</div>
+</body>
+</html>
